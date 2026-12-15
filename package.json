@@ -51,8 +51,8 @@
   },
   "devDependencies": {
     "@types/node": "^22",
-    "@vendure/core": "3.8.2",
-    "@vendure/email-plugin": "3.8.2",
+    "@vendure/core": "3.8.3",
+    "@vendure/email-plugin": "3.8.3",
     "tsup": "^9.0.0",
     "typescript": "^5",
     "vitest": "^5.1.1"
